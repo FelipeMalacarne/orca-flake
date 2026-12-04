@@ -1,13 +1,13 @@
 {
-  "version": "1.4.287",
+  "version": "1.4.288",
   "assets": {
     "aarch64-linux": {
-      "url": "https://github.com/stablyai/orca/releases/download/v1.4.287/orca-linux-arm64.AppImage",
-      "hash": "sha256-ZkrFEATqPTCq/EFv9HNiRUaFDhYeAq1shho/UFOlSEw="
+      "url": "https://github.com/stablyai/orca/releases/download/v1.4.288/orca-linux-arm64.AppImage",
+      "hash": "sha256-q0oMtqkKnzR5P5ssAF4Z17vrtAtzC8s0TboRIZWBLV4="
     },
     "x86_64-linux": {
-      "url": "https://github.com/stablyai/orca/releases/download/v1.4.287/orca-linux.AppImage",
-      "hash": "sha256-IadGa3595wfJx1jFRIYj1cAV/SuH4B6pkQbfrKoEy/k="
+      "url": "https://github.com/stablyai/orca/releases/download/v1.4.288/orca-linux.AppImage",
+      "hash": "sha256-ppqvEGjsffyuIDtazHPNiQKFKOeoz6uyE25+srnDyKY="
     }
   }
 }
